@@ -13,6 +13,7 @@
 
 ## Courses
 
+- [Spec-Driven AI Development](https://el337.com/courses/spec-kit/)
 - [Mastering Astryx](https://el337.com/courses/astryx/)
 - [Build an AI Agent in Typescript](https://el337.com/courses/build-an-ai-agent-in-typescript/)
 - [JavaScript Regular Expressions](https://el337.com/courses/javascript-regular-expressions/)
@@ -21,10 +22,13 @@
 
 ## Latest Videos
 
+- [Free (or Near-Free) AI for the Laid-Off Software Engineer](https://youtu.be/Ikc_FW-vXnI)
+- [Image, Classifier, Analysis Model in a Browser with Web Assembly: Desert Ant Eye 44MB](https://youtu.be/Q9HdAQ1MK3k)
+- [Spec-Driven AI Development:  Spec Kit Bug Extension](https://youtu.be/qLnbazimQm0)
+- [Stop Picking a Side: Local vs Cloud AI](https://youtu.be/aNvx7dT4p8o)
 - [OMLX + Splash: Run MLX LLMs 5x Faster](https://youtu.be/KZdY2a5IbOw)
 - [Find Anything with DigUp Local AI](https://youtu.be/7Jn4MrEmCjw)
 - [Cloning Adobe Is Morally Correct And You Should Do It](https://youtu.be/mVsmhKW6zOM)
-- [How Are These Tiny AI Models So Damn Good?](https://el337.com/tools/desert-ant-cli/)
 
 ## GitHub Activity
 
