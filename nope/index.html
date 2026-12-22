@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; object-src 'none';" />
+  <title>THE BAD MIRACLE // AGUA DULCE ARCHIVE 02</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="./styles/base.css?v=7" />
+  <link rel="stylesheet" href="./styles/transitions.css?v=4" />
+  <link rel="stylesheet" href="./styles/worlds.css?v=14" />
+  <link rel="stylesheet" href="./styles/skyDeep.css?v=7" />
+  <link rel="stylesheet" href="./styles/oprahShot.css?v=8" />
+</head>
+<body>
+  <div id="app" class="surround">
+    <div class="stage-frame" id="stage-frame">
+      <!-- Top optical telemetry bar -->
+      <header class="stage-header" aria-label="Optical Telemetry">
+        <div class="header-left">
+          <span class="brand-mark">THE BAD MIRACLE</span>
+          <span class="divider">//</span>
+          <span id="hud-reel-label" class="telemetry-value">REEL 00 : AGUA DULCE</span>
+        </div>
+        <div class="header-right">
+          <span id="hud-coords" class="telemetry-value">X: 000 Y: 000</span>
+          <span class="divider">|</span>
+          <span id="hud-status" class="telemetry-rec"><span class="rec-dot"></span>STBY</span>
+        </div>
+      </header>
+
+      <!-- Main 4:3 / 16:10 interactive optical stage -->
+      <main class="stage-viewport" id="stage-viewport" tabindex="0" aria-live="polite">
+        <!-- Active scene mounts here -->
+        <div id="scene-root" class="scene-root"></div>
+
+        <!-- Subtle 35mm optical crosshair & corner crop marks -->
+        <div class="optical-overlay" aria-hidden="true">
+          <div class="crop crop-tl"></div>
+          <div class="crop crop-tr"></div>
+          <div class="crop crop-bl"></div>
+          <div class="crop crop-br"></div>
+          <div class="reticle-center" id="reticle-center"></div>
+        </div>
+
+        <!-- Subtle film grain canvas overlay -->
+        <canvas id="grain-canvas" class="grain-canvas" aria-hidden="true"></canvas>
+
+        <!-- Full-stage optical transition layer -->
+        <div id="transition-layer" class="transition-layer" aria-hidden="true"></div>
+      </main>
+
+      <!-- Bottom early-2000s Flash micro-HUD -->
+      <footer class="stage-footer" aria-label="Stage Controls">
+        <div class="footer-left">
+          <span id="hud-frame" class="telemetry-value">FRM 0000 / 0480</span>
+        </div>
+
+        <nav class="footer-reels" aria-label="Optical Reels">
+          <span id="hud-pips" class="hud-pips" aria-label="Archive Convergence"></span>
+          <button type="button" class="hud-btn reel-btn" data-scene="sky">00.SKY</button>
+          <button type="button" class="hud-btn reel-btn" data-scene="haywoods">
+            <span class="reel-status-dot" aria-hidden="true"></span>
+            <span class="reel-label">01.HAYWOOD</span>
+          </button>
+          <button type="button" class="hud-btn reel-btn" data-scene="gordys">
+            <span class="reel-status-dot" aria-hidden="true"></span>
+            <span class="reel-label">02.GORDY</span>
+          </button>
+          <button type="button" class="hud-btn reel-btn" data-scene="jupiters">
+            <span class="reel-status-dot" aria-hidden="true"></span>
+            <span class="reel-label">03.JUPITER</span>
+          </button>
+        </nav>
+      </footer>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js?v=24"></script>
+</body>
+</html>

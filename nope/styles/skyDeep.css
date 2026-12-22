@@ -1,0 +1,786 @@
+/* ==========================================================================
+   04. THE BAD MIRACLE // THE SKY — Full-Bleed 65mm Cinematic World
+   ========================================================================== */
+
+/* Full-screen expansion breaking out of the 4:3 optical stage */
+body.is-sky-expanded .surround {
+  padding: 0;
+  background: #03050a;
+}
+
+body.is-sky-expanded .stage-frame {
+  width: 100vw;
+  height: 100vh;
+  max-height: none;
+  border: none;
+  box-shadow: none;
+  transform: none;
+}
+
+body.is-sky-expanded .stage-header,
+body.is-sky-expanded .stage-footer,
+body.is-sky-expanded .optical-overlay {
+  display: none;
+}
+
+body.is-sky-expanded .stage-viewport {
+  aspect-ratio: auto;
+  width: 100vw;
+  height: 100vh;
+  max-height: none;
+  background: #03050a;
+}
+
+/* Desert thresholds inhaling upward during Concept A Beat 1 */
+.sky-scene.is-inhaling {
+  filter: saturate(0.25) contrast(1.25);
+  transition: filter 800ms ease-in;
+}
+
+.sky-scene.is-inhaling .stage-threshold {
+  transition: transform 1050ms cubic-bezier(0.55, 0, 1, 0.45), opacity 900ms ease-in;
+  transform: translateY(-300px) scale(0.4) rotate(14deg);
+  opacity: 0;
+}
+
+/* Concept A Full-Viewport Cinematic Rupture Layers */
+.rupture-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 88;
+  pointer-events: none;
+  opacity: 0;
+  overflow: hidden;
+  background: #03050a;
+  transition: opacity 700ms ease-in;
+}
+
+.rupture-layer.is-active {
+  opacity: 1;
+}
+
+.rupture-plate-storm {
+  position: absolute;
+  inset: -10%;
+  background: url("../src/assets/sky/deep-sky-storm.jpg") center / cover no-repeat;
+  animation: rupture-zoom 2.6s cubic-bezier(0.2, 0.6, 0.3, 1) forwards;
+}
+
+.rupture-plate-organism {
+  position: absolute;
+  inset: -10%;
+  background: url("../src/assets/sky/occulonimbus-plate.jpg") center / cover no-repeat;
+  mix-blend-mode: screen;
+  opacity: 0;
+  animation: organism-emerge 2.4s ease-in forwards;
+}
+
+@keyframes rupture-zoom {
+  0%   { transform: scale(1.0); }
+  100% { transform: scale(1.24); }
+}
+
+@keyframes organism-emerge {
+  0%   { opacity: 0; transform: scale(0.86); }
+  100% { opacity: 0.95; transform: scale(1.18); }
+}
+
+.aperture-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 90;
+  pointer-events: none;
+}
+
+.aperture-whiteout {
+  position: fixed;
+  inset: 0;
+  background: #faf7ef;
+  opacity: 0;
+  z-index: 95;
+  pointer-events: none;
+  transition: opacity 150ms ease-in;
+}
+
+.aperture-whiteout.is-flashing {
+  opacity: 1;
+}
+
+.aperture-whiteout.is-fading {
+  opacity: 0;
+  transition: opacity 900ms ease-out;
+}
+
+/* Silent 65mm Opening Title Card */
+.rupture-title-card {
+  position: fixed;
+  inset: 0;
+  z-index: 92;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 650ms ease;
+  text-shadow: 0 4px 28px rgba(0, 0, 0, 0.9);
+}
+
+.rupture-title-card.is-visible {
+  opacity: 1;
+}
+
+.rupture-title-card.is-gone {
+  opacity: 0;
+  transition: opacity 850ms ease-out;
+}
+
+.rupture-title-kicker {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.45em;
+  color: #9de8c4;
+}
+
+.rupture-title-main {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(24px, 4vw, 48px);
+  letter-spacing: 0.34em;
+  color: #f6f1e4;
+  text-align: center;
+}
+
+/* Three.js Full-Viewport 3D WebGL Mount */
+.three-sky-mount {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.three-sky-mount.is-behind-2002 {
+  z-index: 5;
+}
+
+/* During 35mm Celluloid Melt, .surround sits above Three.js and gets masked away */
+.surround.is-melting-out {
+  position: relative;
+  z-index: 12;
+}
+
+.melt-burn-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 18;
+  pointer-events: none;
+}
+
+.three-sky-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* ---------- LIVING FULL-BLEED CINEMATIC SKY WORLD ---------- */
+.cinema-sky-world {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #03050a;
+  color: #f0ebe0;
+}
+
+.cinema-sky-world.is-webgl {
+  background: transparent;
+  z-index: 20;
+  animation: sky-ui-emerge 1100ms ease-out forwards;
+}
+
+@keyframes sky-ui-emerge {
+  0%   { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+body.is-sky-expanded .stage-frame,
+body.is-sky-expanded .stage-viewport {
+  background: transparent;
+}
+
+body.is-sky-expanded .stage-frame {
+  position: relative;
+  z-index: 20;
+}
+
+body.is-sky-expanded .stage-viewport {
+  z-index: 20;
+}
+
+.cinema-layer {
+  position: absolute;
+  inset: -6%;
+  background-size: cover;
+  background-position: center;
+  will-change: transform, opacity;
+  pointer-events: none;
+}
+
+.cinema-storm {
+  background-image: url("../src/assets/sky/deep-sky-storm.jpg");
+}
+
+.cinema-organism {
+  background-image: url("../src/assets/sky/occulonimbus-plate.jpg");
+  mix-blend-mode: lighten;
+  transition: opacity 400ms ease;
+}
+
+.cinema-dust-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.cinema-vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 48%, transparent 34%, rgba(2, 4, 9, 0.88) 100%);
+  pointer-events: none;
+  z-index: 6;
+}
+
+.cinema-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 12;
+  pointer-events: none;
+}
+
+.cinema-overlay button,
+.cinema-overlay input {
+  pointer-events: auto;
+}
+
+/* Movement I: Pure Spatial Cinema + Floating Editorial Typography */
+.cinema-corner-title {
+  position: absolute;
+  top: 34px;
+  left: 42px;
+  max-width: 440px;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.85);
+}
+
+.cinema-eyebrow {
+  font-size: 9.5px;
+  letter-spacing: 0.28em;
+  color: #95e6be;
+  margin-bottom: 6px;
+}
+
+.cinema-h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(28px, 3.2vw, 44px);
+  letter-spacing: 0.04em;
+  color: #f8f4ea;
+  line-height: 1.1;
+}
+
+.cinema-sub-ital {
+  margin-top: 6px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  color: rgba(235, 228, 212, 0.82);
+}
+
+.cinema-reticle-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background: transparent;
+  border: none;
+  color: rgba(240, 236, 224, 0.82);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  padding: 4px;
+  transition: transform 200ms ease, color 200ms ease;
+}
+
+.cinema-reticle-pin:hover,
+.cinema-reticle-pin.is-active {
+  color: #ffffff;
+  transform: translate(-50%, -50%) scale(1.06);
+}
+
+.cinema-pin-ring {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1px solid rgba(149, 230, 190, 0.85);
+  box-shadow: 0 0 12px rgba(149, 230, 190, 0.55);
+  background: rgba(5, 12, 18, 0.45);
+}
+
+.cinema-reticle-pin.is-active .cinema-pin-ring {
+  background: #95e6be;
+}
+
+.cinema-pin-tag {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.14em;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.95);
+}
+
+.cinema-floating-caption {
+  position: absolute;
+  right: 42px;
+  bottom: 92px;
+  max-width: 420px;
+  text-align: right;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.92);
+}
+
+.cinema-caption-kicker {
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  color: #95e6be;
+  margin-bottom: 6px;
+}
+
+.cinema-caption-text {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  line-height: 1.62;
+  color: rgba(244, 239, 228, 0.94);
+}
+
+.cinema-unfurl-row {
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  color: rgba(220, 228, 236, 0.72);
+}
+
+.cinema-unfurl-slider {
+  width: 140px;
+  accent-color: #95e6be;
+  cursor: pointer;
+}
+
+/* Movement II: Prestige Documentary Full-Screen Title Sequence */
+.cinema-doc-slide {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 24px 96px;
+  background: radial-gradient(circle at 50% 50%, rgba(4, 8, 16, 0.56) 0%, rgba(3, 6, 12, 0.86) 100%);
+  pointer-events: auto;
+}
+
+.cinema-doc-eyebrow {
+  font-size: 10.5px;
+  letter-spacing: 0.34em;
+  color: #95e6be;
+  margin-bottom: 16px;
+}
+
+.cinema-doc-headline {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  font-size: clamp(28px, 4.2vw, 54px);
+  color: #faf6ec;
+  max-width: 820px;
+  line-height: 1.14;
+  text-shadow: 0 4px 28px rgba(0, 0, 0, 0.85);
+}
+
+.cinema-doc-summary {
+  margin-top: 20px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(17px, 1.75vw, 22px);
+  line-height: 1.72;
+  color: rgba(236, 232, 222, 0.92);
+  max-width: 720px;
+}
+
+.cinema-doc-source {
+  margin-top: 18px;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  color: #d4a44c;
+}
+
+.cinema-doc-nav {
+  margin-top: 32px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.cinema-slide-arrow {
+  background: transparent;
+  border: none;
+  color: rgba(244, 239, 228, 0.82);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.16em;
+  cursor: pointer;
+  padding: 6px 10px;
+}
+
+.cinema-slide-arrow:hover {
+  color: #95e6be;
+}
+
+.cinema-slide-dots {
+  display: flex;
+  gap: 10px;
+}
+
+.cinema-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid rgba(240, 236, 224, 0.5);
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+
+.cinema-dot.is-active {
+  background: #95e6be;
+  border-color: #95e6be;
+}
+
+/* Movement III: 65mm EMP Blackout & Developing Proof */
+.cinema-shot-stage {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+}
+
+.cinema-emp-blackout {
+  position: absolute;
+  inset: 0;
+  background: #020306;
+  opacity: 0.92;
+  transition: opacity 320ms ease;
+  pointer-events: none;
+}
+
+.cinema-shot-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding-bottom: 48px;
+}
+
+.cinema-polaroid-wrap {
+  background: #efe7d2;
+  color: #241b12;
+  padding: 14px 14px 28px;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.9);
+  transform: rotate(-1.5deg) scale(0.95);
+  transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cinema-polaroid-wrap.is-revealed {
+  transform: rotate(-1deg) scale(1.02);
+}
+
+.cinema-polaroid-canvas {
+  display: block;
+  width: min(480px, 82vw);
+  height: auto;
+  border: 1px solid #443728;
+}
+
+.cinema-polaroid-cap {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 9.5px;
+  letter-spacing: 0.16em;
+  font-weight: 700;
+}
+
+.cinema-crank-deck {
+  width: min(460px, 86vw);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.cinema-crank-meter {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cinema-crank-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  color: rgba(244, 239, 225, 0.82);
+}
+
+.cinema-crank-fps {
+  color: #95e6be;
+}
+
+.cinema-crank-pct {
+  color: #d4a44c;
+}
+
+.cinema-crank-bar-track {
+  position: relative;
+  width: 100%;
+  height: 14px;
+  background: rgba(12, 16, 22, 0.85);
+  border: 1px solid rgba(212, 164, 76, 0.45);
+  box-shadow: inset 0 1px 6px rgba(0, 0, 0, 0.85);
+  overflow: hidden;
+}
+
+/* Subtle mechanical tick marks across the RPM gauge */
+.cinema-crank-bar-track::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent 0,
+    transparent 19%,
+    rgba(255, 255, 255, 0.14) 19%,
+    rgba(255, 255, 255, 0.14) 20%
+  );
+  pointer-events: none;
+}
+
+.cinema-crank-bar-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #b87c2a 0%, #e0ae52 65%, #95e6be 100%);
+  box-shadow: 0 0 14px rgba(224, 174, 82, 0.55);
+  transition: background 180ms ease;
+}
+
+.cinema-crank-bar-fill.is-hot {
+  background: linear-gradient(90deg, #d4a44c 0%, #95e6be 60%, #d4ffe8 100%);
+  box-shadow: 0 0 18px rgba(149, 230, 190, 0.85);
+}
+
+.cinema-crank-bar-fill.is-locked {
+  background: #95e6be;
+  box-shadow: 0 0 22px rgba(149, 230, 190, 0.95);
+}
+
+.cinema-crank-meter.is-stalled .cinema-crank-bar-track {
+  border-color: rgba(235, 86, 72, 0.85);
+  box-shadow: 0 0 16px rgba(235, 86, 72, 0.45);
+}
+
+.cinema-crank-meter.is-stalled .cinema-crank-fps,
+.cinema-crank-meter.is-stalled .cinema-crank-pct {
+  color: #ff7b6e;
+}
+
+.cinema-crank-btn {
+  background: rgba(8, 14, 20, 0.65);
+  color: #f4efe1;
+  border: 1px solid rgba(149, 230, 190, 0.75);
+  padding: 12px 26px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  cursor: pointer;
+  user-select: none;
+  transition: background 140ms ease, transform 90ms ease, border-color 140ms ease;
+}
+
+.cinema-crank-btn:hover:not(:disabled) {
+  background: rgba(149, 230, 190, 0.2);
+}
+
+.cinema-crank-btn:active:not(:disabled),
+.cinema-crank-btn.is-pulling {
+  transform: scale(0.96);
+  background: rgba(149, 230, 190, 0.28);
+  border-color: #d4ffe8;
+}
+
+.cinema-crank-btn.is-locked,
+.cinema-crank-btn:disabled {
+  border-color: #95e6be;
+  color: #95e6be;
+  cursor: default;
+  transform: none;
+}
+
+.cinema-crank-readout {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  color: #d4a44c;
+  text-align: center;
+  min-height: 1.4em;
+}
+
+.cinema-unity-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+  pointer-events: auto;
+}
+
+/* Whisper-Quiet Floating Bottom Cinema Rail */
+.cinema-rail {
+  position: absolute;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  z-index: 25;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 18px;
+  background: rgba(4, 7, 14, 0.56);
+  backdrop-filter: blur(8px);
+  border-top: 1px solid rgba(240, 236, 224, 0.16);
+  border-bottom: 1px solid rgba(240, 236, 224, 0.16);
+}
+
+.cinema-rail-btn {
+  background: transparent;
+  border: none;
+  color: rgba(235, 230, 218, 0.68);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  cursor: pointer;
+  padding: 5px 8px;
+  transition: color 180ms ease;
+  white-space: nowrap;
+}
+
+.cinema-rail-btn:hover,
+.cinema-rail-btn.is-active {
+  color: #ffffff;
+}
+
+.cinema-rail-btn.is-active {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-color: #95e6be;
+}
+
+.cinema-rail-sep {
+  color: rgba(235, 230, 218, 0.25);
+}
+
+.cinema-exit-btn {
+  color: rgba(212, 164, 76, 0.85);
+}
+
+.cinema-exit-btn:hover {
+  color: #f4d68c;
+}
+
+@media (max-width: 720px) {
+  .cinema-corner-title {
+    top: 18px;
+    left: 18px;
+  }
+
+  .cinema-floating-caption {
+    left: 18px;
+    right: 18px;
+    bottom: 84px;
+    text-align: left;
+  }
+
+  .cinema-rail {
+    gap: 6px;
+    padding: 6px 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 94%;
+  }
+}
+
+/* --- Gamified 65mm Viewfinder & Exposure Lock Bar --- */
+.cinema-viewfinder-canvas {
+  cursor: crosshair;
+  touch-action: none;
+}
+
+.cinema-gate-status {
+  color: #d4a44c;
+  font-size: 10px;
+}
+
+.cinema-gate-status.is-on-target {
+  color: #95e6be;
+}
+
+.cinema-crank-armed-zone {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 75%;
+  right: 0;
+  background: rgba(149, 230, 190, 0.14);
+  border-left: 2px dashed rgba(149, 230, 190, 0.75);
+  pointer-events: none;
+}
+
+.cinema-exp-bar-track {
+  position: relative;
+  width: 100%;
+  height: 7px;
+  background: rgba(10, 14, 18, 0.88);
+  border: 1px solid rgba(149, 230, 190, 0.35);
+  overflow: hidden;
+}
+
+.cinema-exp-bar-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #4db88a 0%, #95e6be 65%, #e2fff1 100%);
+  box-shadow: 0 0 12px rgba(149, 230, 190, 0.75);
+}
+
+.cinema-exp-bar-fill.is-locked {
+  background: #d4ffe8;
+}
