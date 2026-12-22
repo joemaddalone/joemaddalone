@@ -1,0 +1,1539 @@
+/* ==========================================================================
+   LEVEL 05: THE OPRAH SHOT — 2026 Hyper-Modern Spatial Editorial & Forensic Lab
+   Stark alabaster/white + cobalt + infrared + signal red.
+   Deliberate, unmistakable visual break from 2002 Flash & nocturnal 3D Sky.
+   ========================================================================== */
+
+.oprah-shell {
+  position: fixed;
+  inset: 0;
+  z-index: 65;
+  display: flex;
+  flex-direction: column;
+  background: #f5f4ef;
+  color: #111318;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Helvetica Neue", Arial, sans-serif;
+  overflow: hidden;
+  animation: oprah-enter 420ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes oprah-enter {
+  0% {
+    opacity: 0;
+    filter: brightness(1.8);
+  }
+  100% {
+    opacity: 1;
+    filter: brightness(1);
+  }
+}
+
+/* 1. Breaking News Live Ticker */
+.oprah-ticker {
+  display: flex;
+  align-items: center;
+  height: 32px;
+  background: #0d1016;
+  color: #f5f4ef;
+  border-bottom: 1px solid rgba(17, 19, 24, 0.14);
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.14em;
+}
+
+.oprah-ticker-live {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 0 14px;
+  background: #dc2626;
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  flex-shrink: 0;
+}
+
+.oprah-ticker-viewport {
+  flex: 1;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.oprah-ticker-track {
+  display: inline-flex;
+  align-items: center;
+  gap: 36px;
+  padding-left: 24px;
+  animation: oprah-marquee 42s linear infinite;
+}
+
+@keyframes oprah-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.oprah-ticker-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.oprah-ticker-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #ef4444;
+}
+
+/* 2. Top Editorial Header */
+.oprah-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 28px;
+  background: rgba(255, 255, 255, 0.76);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(17, 19, 24, 0.1);
+  flex-shrink: 0;
+}
+
+.oprah-brand-group {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.oprah-pill-alert {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: #dc2626;
+  background: rgba(220, 38, 38, 0.09);
+  border: 1px solid rgba(220, 38, 38, 0.28);
+  padding: 4px 8px;
+  border-radius: 999px;
+}
+
+.oprah-title {
+  font-size: clamp(24px, 2.5vw, 32px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #0c0e13;
+  line-height: 1;
+}
+
+.oprah-subtitle {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  color: #5b6270;
+}
+
+.oprah-top-metrics {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.oprah-metric-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 1.15;
+}
+
+.oprah-metric-label {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.16em;
+  color: #6b7280;
+}
+
+.oprah-views-num {
+  font-family: var(--font-mono);
+  font-size: 19px;
+  font-weight: 700;
+  color: #0f172a;
+  font-variant-numeric: tabular-nums;
+}
+
+.oprah-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.oprah-nav-btn {
+  background: #ffffff;
+  color: #111318;
+  border: 1px solid rgba(17, 19, 24, 0.18);
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition: background 140ms ease, border-color 140ms ease, transform 100ms ease;
+}
+
+.oprah-nav-btn:hover {
+  background: #eceae3;
+  border-color: rgba(17, 19, 24, 0.35);
+}
+
+.oprah-nav-btn-dark {
+  background: #111318;
+  color: #f5f4ef;
+  border-color: #111318;
+}
+
+.oprah-nav-btn-dark:hover {
+  background: #2563eb;
+  border-color: #2563eb;
+}
+
+/* 3. Command Bar & Workspace Shell */
+.oprah-command-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 28px;
+  background: #eceae3;
+  border-bottom: 1px solid rgba(17, 19, 24, 0.1);
+  flex-shrink: 0;
+  overflow-x: auto;
+}
+
+.oprah-view-btn {
+  background: transparent;
+  color: #475569;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  padding: 7px 14px;
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 140ms ease;
+}
+
+.oprah-view-btn:hover {
+  background: rgba(17, 19, 24, 0.06);
+  color: #0f172a;
+}
+
+.oprah-view-btn.is-active {
+  background: #111318;
+  color: #ffffff;
+  border-color: #111318;
+}
+
+.oprah-random-btn {
+  margin-left: auto;
+  border-color: rgba(37, 99, 235, 0.28);
+  color: #1d4ed8;
+  background: rgba(37, 99, 235, 0.06);
+}
+
+.oprah-random-btn:hover {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+.oprah-workspace {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.oprah-loading,
+.oprah-empty-state {
+  padding: 36px 24px;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 14.5px;
+  letter-spacing: 0.14em;
+  color: #64748b;
+}
+
+/* --- VIEW 01: DISCLOSURE VAULT --- */
+.oprah-vault-layout {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(340px, 0.92fr) minmax(0, 1.35fr);
+  gap: 18px;
+  padding: 16px 28px 20px;
+}
+
+.oprah-vault-left {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 0;
+}
+
+.oprah-search-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #ffffff;
+  border: 1px solid rgba(17, 19, 24, 0.12);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.oprah-search-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid rgba(17, 19, 24, 0.18);
+  border-radius: 8px;
+  background: #faf9f6;
+  color: #0f172a;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+  font-size: 16px;
+  outline: none;
+}
+
+.oprah-search-input:focus {
+  border-color: #2563eb;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.oprah-chip-row,
+.oprah-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.oprah-query-chip {
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 999px;
+  padding: 3px 9px;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  cursor: pointer;
+}
+
+.oprah-query-chip:hover {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.oprah-filter-pill {
+  background: #f4f3ee;
+  color: #475569;
+  border: 1px solid rgba(17, 19, 24, 0.12);
+  border-radius: 6px;
+  padding: 5px 9px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+}
+
+.oprah-filter-pill.is-active {
+  background: #111318;
+  color: #ffffff;
+  border-color: #111318;
+}
+
+.oprah-results-count {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #64748b;
+  padding: 0 2px;
+}
+
+.oprah-results-list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-right: 4px;
+}
+
+.oprah-doc-card {
+  display: flex;
+  gap: 12px;
+  text-align: left;
+  padding: 11px 12px;
+  background: #ffffff;
+  border: 1px solid rgba(17, 19, 24, 0.1);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.oprah-doc-card:hover {
+  border-color: rgba(37, 99, 235, 0.45);
+}
+
+.oprah-doc-card.is-selected {
+  border-color: #111318;
+  box-shadow: 0 0 0 2px rgba(17, 19, 24, 0.14);
+  background: #fcfbf8;
+}
+
+.oprah-doc-thumb {
+  width: 56px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 5px;
+  border: 1px solid rgba(17, 19, 24, 0.14);
+  background: #e2e8f0;
+  flex-shrink: 0;
+}
+
+.oprah-doc-thumb-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: #64748b;
+}
+
+.oprah-doc-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.oprah-doc-meta {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  flex-wrap: wrap;
+}
+
+.oprah-agency-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background: #64748b;
+}
+
+.oprah-agency-dot.is-ag-dow { background: #2563eb; }
+.oprah-agency-dot.is-ag-fbi { background: #dc2626; }
+.oprah-agency-dot.is-ag-nasa { background: #059669; }
+.oprah-agency-dot.is-ag-state { background: #d97706; }
+
+.oprah-doc-agency {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.oprah-doc-year {
+  color: #64748b;
+}
+
+.oprah-doc-score {
+  margin-left: auto;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(37, 99, 235, 0.1);
+  color: #1d4ed8;
+  font-weight: 700;
+}
+
+.oprah-doc-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0c0e13;
+  line-height: 1.28;
+}
+
+.oprah-doc-blurb {
+  font-size: 14.5px;
+  line-height: 1.42;
+  color: #475569;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.oprah-doc-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 2px;
+}
+
+.oprah-kw-tag {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.oprah-kw-tag.is-cat {
+  background: rgba(16, 185, 129, 0.14);
+  color: #047857;
+  font-weight: 700;
+}
+
+/* Split-Screen Document Reader */
+.oprah-reader-pane {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: #ffffff;
+  border: 1px solid rgba(17, 19, 24, 0.12);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+}
+
+.oprah-reader-header {
+  padding: 14px 18px;
+  background: #faf9f6;
+  border-bottom: 1px solid rgba(17, 19, 24, 0.1);
+  flex-shrink: 0;
+}
+
+.oprah-reader-meta-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  letter-spacing: 0.12em;
+  margin-bottom: 4px;
+  flex-wrap: wrap;
+}
+
+.oprah-doc-loc {
+  color: #64748b;
+}
+
+.oprah-dvids-badge {
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: rgba(220, 38, 38, 0.12);
+  color: #b91c1c;
+  font-weight: 700;
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+.oprah-reader-title {
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #0c0e13;
+  margin-bottom: 10px;
+}
+
+.oprah-reader-pager {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+
+.oprah-reader-pager .oprah-nav-btn {
+  white-space: nowrap;
+  flex-shrink: 0;
+  padding: 6px 11px;
+}
+
+.oprah-page-counter {
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #0f172a;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.oprah-pager-hint {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  color: #64748b;
+  white-space: nowrap;
+}
+
+.oprah-reader-split {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(220px, 0.85fr) minmax(0, 1.15fr);
+  gap: 14px;
+  padding: 14px 18px;
+  overflow: hidden;
+}
+
+.oprah-reader-left {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 0;
+}
+
+.oprah-reader-scan-wrap {
+  flex: 1;
+  min-height: 0;
+  background: #0f172a;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: zoom-in;
+  border: 1px solid rgba(17, 19, 24, 0.16);
+}
+
+.oprah-reader-scan-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.oprah-reader-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.oprah-reader-right {
+  min-height: 0;
+  overflow-y: auto;
+  background: #faf9f6;
+  border: 1px solid rgba(17, 19, 24, 0.08);
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+
+.oprah-reader-ocr {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: var(--font-mono);
+  font-size: 14.5px;
+  line-height: 1.62;
+  color: #1e293b;
+}
+
+.oprah-ocr-hit {
+  background: #fef08a;
+  color: #0f172a;
+  padding: 0 2px;
+  border-radius: 2px;
+  font-weight: 700;
+}
+
+.oprah-vis-search {
+  max-width: 380px;
+}
+
+.oprah-status-rail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 6px 28px;
+  background: #eceae3;
+  border-top: 1px solid rgba(17, 19, 24, 0.1);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  color: #64748b;
+  flex-shrink: 0;
+}
+
+.oprah-flash-breach {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: #ffffff;
+  pointer-events: none;
+  animation: oprah-flash-fade 380ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes oprah-flash-fade {
+  0% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+.oprah-neighbors-box {
+  padding: 10px 18px 14px;
+  background: #f8fafc;
+  border-top: 1px solid rgba(17, 19, 24, 0.08);
+  flex-shrink: 0;
+}
+
+.oprah-neighbors-label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #64748b;
+  margin-bottom: 6px;
+}
+
+.oprah-neighbors-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.oprah-neighbor-pill {
+  background: #ffffff;
+  color: #1e293b;
+  border: 1px solid rgba(37, 99, 235, 0.25);
+  border-radius: 6px;
+  padding: 5px 9px;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  cursor: pointer;
+  max-width: 280px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.oprah-neighbor-pill:hover {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+/* --- VIEW 02: 2D SEMANTIC VECTOR CONSTELLATION --- */
+.oprah-vmap-wrap {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px 28px 20px;
+}
+
+.oprah-vmap-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.oprah-map-search {
+  max-width: 460px;
+}
+
+.oprah-vmap-legend {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.oprah-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.oprah-vmap-stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  background: #ffffff;
+  border: 1px solid rgba(17, 19, 24, 0.12);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+}
+
+.oprah-vmap-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.oprah-vmap-tooltip {
+  position: absolute;
+  width: 268px;
+  padding: 10px 12px;
+  background: rgba(15, 23, 42, 0.94);
+  color: #f8fafc;
+  border-radius: 8px;
+  pointer-events: none;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+.oprah-vmap-tt-meta {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.12em;
+  color: #93c5fd;
+  margin-bottom: 4px;
+}
+
+.oprah-vmap-tt-title {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 5px;
+}
+
+.oprah-vmap-tt-hint {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: #94a3b8;
+}
+
+/* --- VIEW 03: VISUAL EVIDENCE GALLERY --- */
+.oprah-visuals-wrap {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px 28px 20px;
+}
+
+.oprah-visuals-grid {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 14px;
+  align-content: start;
+}
+
+.oprah-vis-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  min-height: 232px;
+  text-align: left;
+  background: #ffffff;
+  border: 1px solid rgba(17, 19, 24, 0.12);
+  border-radius: 10px;
+  overflow: hidden;
+  padding: 0;
+  cursor: pointer;
+  transition: transform 140ms ease, box-shadow 140ms ease;
+}
+
+.oprah-vis-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.1);
+}
+
+.oprah-vis-img-wrap {
+  position: relative;
+  width: 100%;
+  height: 162px;
+  flex-shrink: 0;
+  background: #0f172a;
+  overflow: hidden;
+}
+
+.oprah-vis-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.oprah-vis-cat-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  padding: 3px 7px;
+  border-radius: 4px;
+  background: rgba(15, 23, 42, 0.82);
+  color: #f8fafc;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.oprah-vis-meta {
+  padding: 10px 12px;
+}
+
+.oprah-vis-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0c0e13;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.oprah-vis-sub {
+  margin-top: 4px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* --- VIEW 04: VIDEO VAULT --- */
+.oprah-videos-wrap {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 18px 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.oprah-video-drop-banner {
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: #eff6ff;
+  border: 1px solid rgba(37, 99, 235, 0.28);
+  color: #1e3a8a;
+  font-size: 15.5px;
+  line-height: 1.5;
+}
+
+.oprah-section-head {
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: #475569;
+}
+
+.oprah-video-grid,
+.oprah-dvids-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 16px;
+}
+
+.oprah-video-card,
+.oprah-dvids-card {
+  background: #ffffff;
+  border: 1px solid rgba(17, 19, 24, 0.12);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.oprah-video-player {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000000;
+  display: block;
+}
+
+.oprah-video-body {
+  padding: 12px 14px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.oprah-nara-badge {
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: rgba(37, 99, 235, 0.12);
+  color: #1d4ed8;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.oprah-video-title {
+  font-size: 16.5px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #0c0e13;
+}
+
+.oprah-dvids-poster {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  background: #0f172a;
+}
+
+.oprah-dvids-body {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.oprah-dvids-body .oprah-feed-copy {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: auto;
+}
+
+/* --- LIGHTBOX MODAL --- */
+.oprah-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 95;
+  background: rgba(10, 14, 22, 0.84);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.oprah-lightbox[hidden] {
+  display: none;
+}
+
+.oprah-lightbox-card {
+  width: min(1040px, 94vw);
+  max-height: 90vh;
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.5);
+}
+
+.oprah-lightbox-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 18px;
+  border-bottom: 1px solid rgba(17, 19, 24, 0.1);
+}
+
+.oprah-lightbox-cap {
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.oprah-lightbox-actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.oprah-lightbox-img-wrap {
+  flex: 1;
+  min-height: 0;
+  background: #0c0e13;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+  overflow: auto;
+}
+
+.oprah-lightbox-img {
+  max-width: 100%;
+  max-height: 76vh;
+  object-fit: contain;
+}
+
+/* 3b. View 05 Split Grid (3D Lab) */
+.oprah-grid {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.32fr) minmax(340px, 0.88fr);
+  gap: 20px;
+  padding: 20px 28px 24px;
+}
+
+/* Left: 3D Shader Forensic Lab */
+.oprah-lab-col {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 0;
+}
+
+.oprah-lab-viewport {
+  position: relative;
+  flex: 1;
+  min-height: 320px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(17, 19, 24, 0.12);
+  background:
+    radial-gradient(circle at 50% 42%, #ffffff 0%, #eae8e1 100%);
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.08);
+  transition: background 280ms ease;
+}
+
+.oprah-lab-viewport.is-mode-lidar,
+.oprah-lab-viewport.is-mode-thermal,
+.oprah-lab-viewport.is-mode-xray {
+  background: radial-gradient(circle at 50% 45%, #111827 0%, #05070c 100%);
+  border-color: rgba(17, 19, 24, 0.35);
+}
+
+.oprah-lab-canvas-host {
+  position: absolute;
+  inset: 0;
+}
+
+.oprah-lab-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.86);
+  color: #111318;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(17, 19, 24, 0.12);
+  pointer-events: none;
+}
+
+.oprah-lab-viewport.is-mode-lidar .oprah-lab-badge,
+.oprah-lab-viewport.is-mode-thermal .oprah-lab-badge,
+.oprah-lab-viewport.is-mode-xray .oprah-lab-badge {
+  background: rgba(10, 14, 24, 0.78);
+  color: #f8fafc;
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+.oprah-lab-hud-bot {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(17, 19, 24, 0.1);
+  pointer-events: none;
+}
+
+.oprah-lab-viewport.is-mode-lidar .oprah-lab-hud-bot,
+.oprah-lab-viewport.is-mode-thermal .oprah-lab-hud-bot,
+.oprah-lab-viewport.is-mode-xray .oprah-lab-hud-bot {
+  background: rgba(10, 14, 24, 0.74);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.oprah-lab-readout {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  color: #1e293b;
+}
+
+.oprah-lab-hint {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  color: #64748b;
+  white-space: nowrap;
+}
+
+.oprah-lab-viewport.is-mode-lidar .oprah-lab-readout,
+.oprah-lab-viewport.is-mode-thermal .oprah-lab-readout,
+.oprah-lab-viewport.is-mode-xray .oprah-lab-readout {
+  color: #e2e8f0;
+}
+
+.oprah-lab-viewport.is-mode-lidar .oprah-lab-hint,
+.oprah-lab-viewport.is-mode-thermal .oprah-lab-hint,
+.oprah-lab-viewport.is-mode-xray .oprah-lab-hint {
+  color: #94a3b8;
+}
+
+.oprah-lab-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 12px 14px;
+  background: #ffffff;
+  border: 1px solid rgba(17, 19, 24, 0.1);
+  border-radius: 12px;
+}
+
+.oprah-mode-row {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.oprah-mode-btn {
+  background: #f3f2ed;
+  color: #334155;
+  border: 1px solid rgba(17, 19, 24, 0.1);
+  border-radius: 7px;
+  padding: 7px 12px;
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition: all 140ms ease;
+}
+
+.oprah-mode-btn:hover {
+  background: #e7e5de;
+  color: #0f172a;
+}
+
+.oprah-mode-btn.is-active {
+  background: #111318;
+  color: #ffffff;
+  border-color: #111318;
+}
+
+.oprah-slider-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.oprah-slider-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #475569;
+}
+
+.oprah-slider {
+  width: 96px;
+  accent-color: #2563eb;
+  cursor: pointer;
+}
+
+/* Right: Editorial Wire & Dossier Panel */
+.oprah-feed-col {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: #ffffff;
+  border: 1px solid rgba(17, 19, 24, 0.1);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+}
+
+.oprah-tab-bar {
+  display: flex;
+  border-bottom: 1px solid rgba(17, 19, 24, 0.1);
+  background: #faf9f6;
+  padding: 6px;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.oprah-tab-btn {
+  flex: 1;
+  background: transparent;
+  color: #475569;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 10px;
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  cursor: pointer;
+  transition: background 140ms ease, color 140ms ease;
+}
+
+.oprah-tab-btn:hover {
+  background: rgba(17, 19, 24, 0.05);
+  color: #111318;
+}
+
+.oprah-tab-btn.is-active {
+  background: #111318;
+  color: #ffffff;
+}
+
+.oprah-tab-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Feed Cards */
+.oprah-feed-card {
+  padding: 14px 15px;
+  border-radius: 10px;
+  background: #faf9f6;
+  border: 1px solid rgba(17, 19, 24, 0.08);
+  border-left: 3px solid #2563eb;
+}
+
+.oprah-feed-card.is-tone-verified {
+  border-left-color: #10b981;
+}
+
+.oprah-feed-card.is-tone-alert {
+  border-left-color: #dc2626;
+}
+
+.oprah-feed-card.is-tone-science {
+  border-left-color: #0284c7;
+}
+
+.oprah-feed-card.is-tone-viral {
+  border-left-color: #d97706;
+}
+
+.oprah-feed-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+
+.oprah-feed-outlet {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.oprah-feed-tag {
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(17, 19, 24, 0.07);
+  color: #334155;
+  font-weight: 700;
+}
+
+.oprah-feed-time {
+  margin-left: auto;
+  color: #64748b;
+}
+
+.oprah-feed-head {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+  color: #0c0e13;
+  margin-bottom: 6px;
+}
+
+.oprah-feed-copy {
+  font-size: 16px;
+  line-height: 1.55;
+  color: #3f4654;
+}
+
+/* 65mm Plate Tab */
+.oprah-plate-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.oprah-plate-figure {
+  margin: 0;
+  background: #0d1016;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(17, 19, 24, 0.14);
+}
+
+.oprah-plate-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.oprah-plate-cap {
+  padding: 9px 12px;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  letter-spacing: 0.12em;
+  color: #cbd5e1;
+}
+
+.oprah-exif-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+}
+
+.oprah-exif-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(17, 19, 24, 0.08);
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+}
+
+.oprah-exif-row dt {
+  color: #64748b;
+  letter-spacing: 0.1em;
+}
+
+.oprah-exif-row dd {
+  margin: 0;
+  color: #0f172a;
+  font-weight: 600;
+  text-align: right;
+}
+
+/* Caveat Emptor Verdict Tab */
+.oprah-verdict-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 8px 4px;
+}
+
+.oprah-verdict-kicker {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: #dc2626;
+}
+
+.oprah-verdict-quote {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 30px;
+  line-height: 1.24;
+  font-weight: 400;
+  color: #0c0e13;
+}
+
+.oprah-verdict-p {
+  font-size: 17px;
+  line-height: 1.65;
+  color: #374151;
+}
+
+.oprah-verdict-stamp {
+  margin-top: 8px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: #111318;
+  color: #f5f4ef;
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-align: center;
+}
+
+/* Caveat Emptor Unlock Button inside Movement III (skyDeep) */
+.cinema-oprah-unlock-btn {
+  margin-top: 4px;
+  background: #f5f4ef;
+  color: #0c0e13;
+  border: 1px solid #ffffff;
+  padding: 13px 28px;
+  font-family: var(--font-mono);
+  font-size: 15.5px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  cursor: pointer;
+  box-shadow: 0 0 28px rgba(245, 244, 239, 0.45);
+  transition: transform 150ms ease, background 150ms ease, box-shadow 150ms ease;
+  animation: oprah-btn-reveal 550ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.cinema-oprah-unlock-btn:hover {
+  background: #ffffff;
+  transform: translateY(-1px) scale(1.02);
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.72);
+}
+
+@keyframes oprah-btn-reveal {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .oprah-grid {
+    grid-template-columns: 1fr;
+    overflow-y: auto;
+  }
+
+  .oprah-lab-viewport {
+    min-height: 280px;
+  }
+}

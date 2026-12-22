@@ -1,0 +1,76 @@
+/* ==========================================================================
+   Optical Stage Transitions (Iris, Shutter, NTSC Sync-Roll, Vector Lasso)
+   ========================================================================== */
+
+.transition-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 55;
+  opacity: 0;
+}
+
+.transition-layer.is-active {
+  pointer-events: all;
+  opacity: 1;
+}
+
+/* 1. Camera Iris Wipe */
+.tx-iris {
+  background: #060607;
+  clip-path: circle(0% at 50% 50%);
+  animation: iris-close-open 560ms cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes iris-close-open {
+  0%   { clip-path: circle(0% at 50% 50%); opacity: 1; }
+  45%  { clip-path: circle(100% at 50% 50%); opacity: 1; }
+  55%  { clip-path: circle(100% at 50% 50%); opacity: 1; }
+  100% { clip-path: circle(0% at 50% 50%); opacity: 0; }
+}
+
+/* 2. Mechanical 35mm Shutter Snap (Haywood's) */
+.tx-shutter {
+  background: #0a0908;
+  animation: shutter-snap 420ms steps(4, end) forwards;
+}
+
+@keyframes shutter-snap {
+  0%   { opacity: 0; transform: scaleY(0.05); }
+  35%  { opacity: 1; transform: scaleY(1); background: #090807; }
+  55%  { opacity: 0.95; transform: scaleY(1); background: #d6c5a3; }
+  100% { opacity: 0; transform: scaleY(0.02); }
+}
+
+/* 3. NTSC Vertical-Hold Sync Roll (Gordy's Home) */
+.tx-ntsc {
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.9) 0px,
+    rgba(255, 255, 255, 0.9) 2px,
+    rgba(10, 12, 18, 0.95) 2px,
+    rgba(10, 12, 18, 0.95) 6px
+  );
+  animation: ntsc-roll 520ms linear forwards;
+}
+
+@keyframes ntsc-roll {
+  0%   { opacity: 0; transform: translateY(-30%) skewX(4deg); filter: hue-rotate(0deg); }
+  25%  { opacity: 1; transform: translateY(15%) skewX(-8deg); filter: hue-rotate(90deg); }
+  55%  { opacity: 1; transform: translateY(-10%) skewX(6deg); filter: hue-rotate(-60deg); }
+  85%  { opacity: 0.6; transform: translateY(5%) skewX(0deg); }
+  100% { opacity: 0; transform: translateY(0); }
+}
+
+/* 4. 2002 Flash Vector Star / Lasso Wipe (Jupiter's Claim) */
+.tx-lasso {
+  background: radial-gradient(circle at 50% 50%, #e4b63c 0%, #a8281c 62%, #1d0c08 100%);
+  animation: lasso-wipe 520ms cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+@keyframes lasso-wipe {
+  0%   { clip-path: polygon(50% 50%, 50% 50%, 50% 50%, 50% 50%, 50% 50%); opacity: 1; }
+  45%  { clip-path: polygon(50% -30%, 130% 35%, 100% 130%, 0% 130%, -30% 35%); opacity: 1; }
+  60%  { clip-path: polygon(50% -30%, 130% 35%, 100% 130%, 0% 130%, -30% 35%); opacity: 1; }
+  100% { clip-path: polygon(50% 50%, 50% 50%, 50% 50%, 50% 50%, 50% 50%); opacity: 0; }
+}
