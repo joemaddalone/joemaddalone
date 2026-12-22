@@ -1,0 +1,91 @@
+{
+  "id": 1329471,
+  "title": "Carolina Caroline",
+  "originalTitle": "Carolina Caroline",
+  "overview": "A young woman, desperate to leave her small town, runs away with a charming con man, embarking on a crime and passion-filled journey through the Southeast to find her estranged mother.",
+  "releaseDate": "2026-06-05",
+  "posterPath": "/9Jkylw7Y5NQyi7C8IwXLBvVSrH2.jpg",
+  "backdropPath": "/5dE3rixgMUTXOQLuO3zya4zSFav.jpg",
+  "genres": [
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "runtime": 107,
+  "voteAverage": 6.733,
+  "voteCount": 129,
+  "popularity": 2.9813,
+  "status": "Released",
+  "tagline": "See the angle.",
+  "budget": 0,
+  "revenue": 0,
+  "productionCompanies": [
+    {
+      "id": 85815,
+      "name": "Bee-Hive Productions",
+      "logoPath": null,
+      "originCountry": "US"
+    },
+    {
+      "id": 27497,
+      "name": "Star Thrower Entertainment",
+      "logoPath": "/F8mSKEBTORPIYJ3XNvSFb5FEUD.png",
+      "originCountry": "US"
+    },
+    {
+      "id": 182008,
+      "name": "Create & Complete Entertainment",
+      "logoPath": null,
+      "originCountry": "US"
+    },
+    {
+      "id": 197680,
+      "name": "The Wonder Company",
+      "logoPath": null,
+      "originCountry": "US"
+    },
+    {
+      "id": 173946,
+      "name": "MacPac Entertainment",
+      "logoPath": "/As69t46gOyxtUzcQ3fdz5XAVzE2.png",
+      "originCountry": "US"
+    },
+    {
+      "id": 7493,
+      "name": "FilmNation Entertainment",
+      "logoPath": "/fHitYiGUCkRafgt6VPYQlXWLkdp.png",
+      "originCountry": "US"
+    }
+  ],
+  "productionCountries": [
+    {
+      "iso31661": "US",
+      "name": "United States"
+    }
+  ],
+  "spokenLanguages": [
+    {
+      "englishName": "English",
+      "iso6391": "en",
+      "name": "English"
+    }
+  ],
+  "adult": false,
+  "video": false,
+  "originalLanguage": "en",
+  "imdbId": "tt33365126",
+  "homepage": "https://www.carolinacarolinemovie.com"
+}

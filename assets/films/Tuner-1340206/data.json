@@ -1,0 +1,83 @@
+{
+  "id": 1340206,
+  "title": "Tuner",
+  "originalTitle": "Tuner",
+  "overview": "A gifted piano tuner's meticulous skills for tuning pianos lead him to discover an unexpected aptitude for cracking safes, turning his life upside down.",
+  "releaseDate": "2026-05-21",
+  "posterPath": "/5OvA3i9wZs5jHu0DCrfmXlzAM67.jpg",
+  "backdropPath": "/y04gpYp8rJoUud6vf8okqHIdP4V.jpg",
+  "genres": [
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 10749,
+      "name": "Romance"
+    },
+    {
+      "id": 10402,
+      "name": "Music"
+    }
+  ],
+  "runtime": 108,
+  "voteAverage": 7.526,
+  "voteCount": 762,
+  "popularity": 13.5802,
+  "status": "Released",
+  "tagline": "Everybody has one hidden talent.",
+  "budget": 7000000,
+  "revenue": 13505364,
+  "productionCompanies": [
+    {
+      "id": 22146,
+      "name": "Black Bear Pictures",
+      "logoPath": "/v37N1mFeXNQfvPankg3feBhVvM7.png",
+      "originCountry": "US"
+    },
+    {
+      "id": 82552,
+      "name": "Elevation Pictures",
+      "logoPath": "/cLEXKtCpRQs0meQwT7HK6u3QmRH.png",
+      "originCountry": "CA"
+    },
+    {
+      "id": 272916,
+      "name": "English Breakfast Productions",
+      "logoPath": "/wEJxjHqXPgOCjD0neQPmBOqou1t.png",
+      "originCountry": "US"
+    }
+  ],
+  "productionCountries": [
+    {
+      "iso31661": "CA",
+      "name": "Canada"
+    },
+    {
+      "iso31661": "US",
+      "name": "United States"
+    }
+  ],
+  "spokenLanguages": [
+    {
+      "englishName": "Hebrew",
+      "iso6391": "he",
+      "name": "עברית"
+    },
+    {
+      "englishName": "English",
+      "iso6391": "en",
+      "name": "English"
+    },
+    {
+      "englishName": "Korean",
+      "iso6391": "ko",
+      "name": "한국어"
+    }
+  ],
+  "adult": false,
+  "video": false,
+  "originalLanguage": "en",
+  "imdbId": "tt33296751",
+  "homepage": "https://www.tuner.movie"
+}

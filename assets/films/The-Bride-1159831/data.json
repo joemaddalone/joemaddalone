@@ -1,0 +1,75 @@
+{
+  "id": 1159831,
+  "title": "The Bride!",
+  "originalTitle": "The Bride!",
+  "overview": "A lonely Frankenstein travels to 1930s Chicago to ask groundbreaking scientist Dr. Euphronious to create a companion for him. The two revive a murdered young woman and The Bride is born. But what ensues is beyond what either of them imagined.",
+  "releaseDate": "2026-03-04",
+  "posterPath": "/lV8YHwGkYZsm6EfIqnhaSz2avKt.jpg",
+  "backdropPath": "/uXgWbwxmCW6XZ3ylRThk9Sqhwwq.jpg",
+  "genres": [
+    {
+      "id": 878,
+      "name": "Science Fiction"
+    },
+    {
+      "id": 27,
+      "name": "Horror"
+    },
+    {
+      "id": 14,
+      "name": "Fantasy"
+    }
+  ],
+  "runtime": 127,
+  "voteAverage": 6.026,
+  "voteCount": 750,
+  "popularity": 8.9272,
+  "status": "Released",
+  "tagline": "Here comes the mother f*%#ing bride!",
+  "budget": 80000000,
+  "revenue": 23944025,
+  "productionCompanies": [
+    {
+      "id": 206484,
+      "name": "First Love Films",
+      "logoPath": "/idtVhXTYXZzLxMYhxzxJHArB8dG.png",
+      "originCountry": "US"
+    },
+    {
+      "id": 174,
+      "name": "Warner Bros. Pictures",
+      "logoPath": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+      "originCountry": "US"
+    },
+    {
+      "id": 275188,
+      "name": "In The Current Company",
+      "logoPath": null,
+      "originCountry": "US"
+    },
+    {
+      "id": 216687,
+      "name": "Domain Entertainment",
+      "logoPath": "/kKVYqekveOvLK1IgqdJojLjQvtu.png",
+      "originCountry": "US"
+    }
+  ],
+  "productionCountries": [
+    {
+      "iso31661": "US",
+      "name": "United States"
+    }
+  ],
+  "spokenLanguages": [
+    {
+      "englishName": "English",
+      "iso6391": "en",
+      "name": "English"
+    }
+  ],
+  "adult": false,
+  "video": false,
+  "originalLanguage": "en",
+  "imdbId": "tt30851137",
+  "homepage": "https://www.thebridemovie.com"
+}

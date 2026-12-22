@@ -1,0 +1,159 @@
+{
+  "id": 1381273,
+  "title": "Paper Tiger",
+  "originalTitle": "Paper Tiger",
+  "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+  "releaseDate": "2026-11-13",
+  "posterPath": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+  "backdropPath": "/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+  "genres": [
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "runtime": 115,
+  "voteAverage": 7.056,
+  "voteCount": 180,
+  "popularity": 66.639,
+  "status": "Released",
+  "tagline": "All debts are paid in blood.",
+  "budget": 15000000,
+  "revenue": 6194824,
+  "productionCompanies": [
+    {
+      "id": 30666,
+      "name": "RT Features",
+      "logoPath": "/g8LmDZVFWDRJW72sj0nAj1gh8ac.png",
+      "originCountry": "BR"
+    },
+    {
+      "id": 176106,
+      "name": "Leone Film Group",
+      "logoPath": "/pvIH3cW987c4UKcKWnmq8V3nK0v.png",
+      "originCountry": "IT"
+    },
+    {
+      "id": 19671,
+      "name": "Keep Your Head Productions",
+      "logoPath": "/8g2hBphdYM8Fc5r4o0hfGXBnquv.png",
+      "originCountry": "US"
+    },
+    {
+      "id": 80698,
+      "name": "Vixens",
+      "logoPath": "/w4qRoVIvXPdrOpNMr6dQ8U2CR3.png",
+      "originCountry": "FR"
+    },
+    {
+      "id": 311691,
+      "name": "Jury Rigged Pictures",
+      "logoPath": null,
+      "originCountry": "US"
+    },
+    {
+      "id": 311692,
+      "name": "Vice Pictures",
+      "logoPath": "/qazltfpokT7fV2cupoOD39ZtnTU.png",
+      "originCountry": "IT"
+    },
+    {
+      "id": 227077,
+      "name": "Mid March Media",
+      "logoPath": "/9pSCW1pXlXsJ0B3fBiyHyzRSylD.png",
+      "originCountry": "CY"
+    },
+    {
+      "id": 247676,
+      "name": "LEAF Entertainment",
+      "logoPath": "/nZF5aZqmKpys4LgyUaIi88k7H4I.png",
+      "originCountry": "US"
+    },
+    {
+      "id": 19916,
+      "name": "Lotus Production",
+      "logoPath": "/dOQ7UtUAqydn5zmx3qElFIMqn6t.png",
+      "originCountry": "IT"
+    },
+    {
+      "id": 311693,
+      "name": "BNF Capital",
+      "logoPath": "/z9qiqJU5dxlgNu8dh8OJt86d8vc.png",
+      "originCountry": "GB"
+    },
+    {
+      "id": 117761,
+      "name": "Streamline Global",
+      "logoPath": "/4Aa24Ase2LR6wesRolVQ0vinI8T.png",
+      "originCountry": "US"
+    },
+    {
+      "id": 311694,
+      "name": "Film Committee at Media City Qatar",
+      "logoPath": null,
+      "originCountry": "QA"
+    },
+    {
+      "id": 160007,
+      "name": "Orogen Entertainment",
+      "logoPath": "/dsUGgrrbqYZcHLKZQnrf3zEs6db.png",
+      "originCountry": "US"
+    },
+    {
+      "id": 96310,
+      "name": "LB Entertainment",
+      "logoPath": "/tBxSNuzARadiaBpIJ3qmdPG5BCz.png",
+      "originCountry": "US"
+    }
+  ],
+  "productionCountries": [
+    {
+      "iso31661": "US",
+      "name": "United States"
+    },
+    {
+      "iso31661": "BR",
+      "name": "Brazil"
+    },
+    {
+      "iso31661": "IT",
+      "name": "Italy"
+    },
+    {
+      "iso31661": "FR",
+      "name": "France"
+    },
+    {
+      "iso31661": "CY",
+      "name": "Cyprus"
+    },
+    {
+      "iso31661": "GB",
+      "name": "United Kingdom"
+    },
+    {
+      "iso31661": "QA",
+      "name": "Qatar"
+    }
+  ],
+  "spokenLanguages": [
+    {
+      "englishName": "English",
+      "iso6391": "en",
+      "name": "English"
+    }
+  ],
+  "adult": false,
+  "video": false,
+  "originalLanguage": "en",
+  "imdbId": "tt34385689",
+  "homepage": "https://www.neonrated.com/film/paper-tiger"
+}

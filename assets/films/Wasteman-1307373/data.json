@@ -1,0 +1,75 @@
+{
+  "id": 1307373,
+  "title": "Wasteman",
+  "originalTitle": "Wasteman",
+  "overview": "Taylor's hopes for a fresh start post-parole are jeopardised by cellmate Dee's arrival. As Dee takes Taylor under his wing, a vicious attack tests their bond, forcing Taylor to choose between protecting Dee and his own chances at freedom.",
+  "releaseDate": "2026-02-20",
+  "posterPath": "/lKK9ImwpoTCwDZKgYpjIIJCnlf0.jpg",
+  "backdropPath": "/qLp9td9ZfOe7G6wHhrepKtIH5Qe.jpg",
+  "genres": [
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "runtime": 90,
+  "voteAverage": 7.4,
+  "voteCount": 165,
+  "popularity": 4.2341,
+  "status": "Released",
+  "tagline": "A bold new vision of life inside.",
+  "budget": 1200000,
+  "revenue": 1205018,
+  "productionCompanies": [
+    {
+      "id": 61922,
+      "name": "Bankside Films",
+      "logoPath": "/aGPysvtFfH8d8UjekpZD3GT9m7k.png",
+      "originCountry": "GB"
+    },
+    {
+      "id": 231906,
+      "name": "Hoopsa Films",
+      "logoPath": null,
+      "originCountry": "GB"
+    },
+    {
+      "id": 85136,
+      "name": "Agile Films",
+      "logoPath": "/gkOBQC95ZhfwC1KKokZbLYh1wPV.png",
+      "originCountry": "GB"
+    },
+    {
+      "id": 192277,
+      "name": "It's All Made Up Productions",
+      "logoPath": "/6EWCQcniXEDLdkD8Go4dge64HWf.png",
+      "originCountry": "GB"
+    }
+  ],
+  "productionCountries": [
+    {
+      "iso31661": "GB",
+      "name": "United Kingdom"
+    }
+  ],
+  "spokenLanguages": [
+    {
+      "englishName": "English",
+      "iso6391": "en",
+      "name": "English"
+    }
+  ],
+  "adult": false,
+  "video": false,
+  "originalLanguage": "en",
+  "imdbId": "tt29028515",
+  "homepage": "https://www.bankside-films.com/films/wasteman"
+}

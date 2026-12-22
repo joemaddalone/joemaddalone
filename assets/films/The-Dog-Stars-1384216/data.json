@@ -1,0 +1,63 @@
+{
+  "id": 1384216,
+  "title": "The Dog Stars",
+  "originalTitle": "The Dog Stars",
+  "overview": "After the world's population has been ravaged by a pandemic, a man lives a lonesome existence in a Colorado airplane hangar with his dog and a dour gunman he has befriended. When a mysterious transmission comes through on the radio while he’s flying his old Cessna, it sparks a hunt for the provenance of the sound.",
+  "releaseDate": "2026-08-26",
+  "posterPath": "/5O616X9vmRzQdB68PHzBewPittd.jpg",
+  "backdropPath": "/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    },
+    {
+      "id": 878,
+      "name": "Science Fiction"
+    }
+  ],
+  "runtime": 119,
+  "voteAverage": 7.103,
+  "voteCount": 1330,
+  "popularity": 22.6351,
+  "status": "Released",
+  "tagline": "At the end of the world, no one survives alone.",
+  "budget": 110000000,
+  "revenue": 39203493,
+  "productionCompanies": [
+    {
+      "id": 127928,
+      "name": "20th Century Studios",
+      "logoPath": "/h0rjX5vjW5r8yEnUBStFarjcLT4.png",
+      "originCountry": "US"
+    },
+    {
+      "id": 221347,
+      "name": "Scott Free Productions",
+      "logoPath": "/3X9yhp3PbWts6uZ9KpUbWLFAfvl.png",
+      "originCountry": "US"
+    }
+  ],
+  "productionCountries": [
+    {
+      "iso31661": "US",
+      "name": "United States"
+    }
+  ],
+  "spokenLanguages": [
+    {
+      "englishName": "English",
+      "iso6391": "en",
+      "name": "English"
+    }
+  ],
+  "adult": false,
+  "video": false,
+  "originalLanguage": "en",
+  "imdbId": "tt21285562",
+  "homepage": "https://www.20thcenturystudios.com/movies/the-dog-stars"
+}

@@ -1,0 +1,85 @@
+{
+  "id": 1433583,
+  "title": "The Weight",
+  "originalTitle": "The Weight",
+  "overview": "When Samuel is torn from his daughter and sent to a brutal prison, Warden Clancy offers him a high-stakes proposition: smuggle gold out of a remote mine with a dangerous crew of prisoners and he’ll win his freedom.",
+  "releaseDate": "2026-09-16",
+  "posterPath": "/8i5iZV50CoEtmDCFM7RSxCkpE8h.jpg",
+  "backdropPath": "/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "runtime": 114,
+  "voteAverage": 7,
+  "voteCount": 173,
+  "popularity": 8.1531,
+  "status": "Released",
+  "tagline": "A tale of good and evil.",
+  "budget": 0,
+  "revenue": 0,
+  "productionCompanies": [
+    {
+      "id": 25540,
+      "name": "Fields Entertainment",
+      "logoPath": null,
+      "originCountry": "US"
+    },
+    {
+      "id": 98506,
+      "name": "Under the Influence Productions",
+      "logoPath": "/rZTbndYDTnnNhgPSNRc6PJlYZyB.png",
+      "originCountry": "US"
+    },
+    {
+      "id": 20037,
+      "name": "Augenschein Filmproduktion",
+      "logoPath": "/6W92BtQOutAi9KFp0aeb41RBH95.png",
+      "originCountry": "DE"
+    },
+    {
+      "id": 209127,
+      "name": "Logical Content Ventures",
+      "logoPath": "/6kby8aYYQX7RqPGs0DPIGMtG2Sg.png",
+      "originCountry": "FR"
+    },
+    {
+      "id": 44225,
+      "name": "Construction Film",
+      "logoPath": "/faD1loVvInTAOnwWpqNPRXe3Itj.png",
+      "originCountry": "DE"
+    }
+  ],
+  "productionCountries": [
+    {
+      "iso31661": "US",
+      "name": "United States"
+    },
+    {
+      "iso31661": "DE",
+      "name": "Germany"
+    },
+    {
+      "iso31661": "FR",
+      "name": "France"
+    }
+  ],
+  "spokenLanguages": [
+    {
+      "englishName": "English",
+      "iso6391": "en",
+      "name": "English"
+    }
+  ],
+  "adult": false,
+  "video": false,
+  "originalLanguage": "en",
+  "imdbId": "tt10794054",
+  "homepage": "https://www.vert-ent.com/library/the-weight"
+}

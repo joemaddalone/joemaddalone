@@ -1,0 +1,87 @@
+{
+  "id": 1198984,
+  "title": "We Bury the Dead",
+  "originalTitle": "We Bury the Dead",
+  "overview": "After a catastrophic military disaster reanimates the dead, Ava searches for her missing husband amidst an increasingly hostile world.",
+  "releaseDate": "2026-01-01",
+  "posterPath": "/xZqo0yPARmyF8TACVNyaOACkYWG.jpg",
+  "backdropPath": "/vbkW4KerpshPZnP84w9qwSfYrhu.jpg",
+  "genres": [
+    {
+      "id": 27,
+      "name": "Horror"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "runtime": 95,
+  "voteAverage": 6.097,
+  "voteCount": 455,
+  "popularity": 4.983,
+  "status": "Released",
+  "tagline": "Volunteers needed.",
+  "budget": 0,
+  "revenue": 3745163,
+  "productionCompanies": [
+    {
+      "id": 55570,
+      "name": "Campfire Studios",
+      "logoPath": "/mKD4k9RHPkauvQIQsyGb6tzNAWg.png",
+      "originCountry": "US"
+    },
+    {
+      "id": 215935,
+      "name": "Gramercy Park Media",
+      "logoPath": "/pYh0UKZbx8WGKLDZuBkq7WwvGSH.png",
+      "originCountry": "US"
+    },
+    {
+      "id": 29051,
+      "name": "Lotterywest",
+      "logoPath": "/A1XlmlkNkrMe4AAeFpSHCjW68BJ.png",
+      "originCountry": "AU"
+    },
+    {
+      "id": 7888,
+      "name": "ScreenWest",
+      "logoPath": "/6HhOnizpDOvKjprTl47tPqvHLvZ.png",
+      "originCountry": "AU"
+    },
+    {
+      "id": 7584,
+      "name": "Screen Australia",
+      "logoPath": "/eGkfvvyf4fJTvBUR1xt1669IPA3.png",
+      "originCountry": "AU"
+    },
+    {
+      "id": 101131,
+      "name": "The Penguin Empire",
+      "logoPath": null,
+      "originCountry": "AU"
+    }
+  ],
+  "productionCountries": [
+    {
+      "iso31661": "AU",
+      "name": "Australia"
+    },
+    {
+      "iso31661": "US",
+      "name": "United States"
+    }
+  ],
+  "spokenLanguages": [
+    {
+      "englishName": "English",
+      "iso6391": "en",
+      "name": "English"
+    }
+  ],
+  "adult": false,
+  "video": false,
+  "originalLanguage": "en",
+  "imdbId": "tt29713093",
+  "homepage": "https://www.umbrellaent.com.au/film/we-bury-the-dead"
+}

@@ -1,0 +1,36 @@
+Film: Wasteman
+Original Title: Wasteman
+Release Date: 2026-02-20
+Runtime: 90 minutes
+Rating: 7.4/10 (165 votes)
+Popularity: 4.2341
+Status: Released
+
+Tagline: "A bold new vision of life inside."
+
+Overview:
+Taylor's hopes for a fresh start post-parole are jeopardised by cellmate Dee's arrival. As Dee takes Taylor under his wing, a vicious attack tests their bond, forcing Taylor to choose between protecting Dee and his own chances at freedom.
+
+Genres:
+- Crime
+- Drama
+- Thriller
+
+Production Companies:
+- Bankside Films (GB)
+- Hoopsa Films (GB)
+- Agile Films (GB)
+- It's All Made Up Productions (GB)
+
+Production Countries:
+- United Kingdom
+
+Spoken Languages:
+- English (English)
+
+Budget: $1,200,000
+Revenue: $1,205,018
+IMDB: https://www.imdb.com/title/tt29028515
+Homepage: https://www.bankside-films.com/films/wasteman
+
+Data retrieved on: 2026-12-22T21:39:09.244Z
