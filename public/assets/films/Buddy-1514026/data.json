@@ -1,0 +1,84 @@
+{
+  "id": 1514026,
+  "title": "Buddy",
+  "originalTitle": "Buddy",
+  "overview": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world.",
+  "releaseDate": "2026-08-27",
+  "posterPath": "/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+  "backdropPath": "/kghxBvN7f3vUt377yjO4ygbefYN.jpg",
+  "genres": [
+    {
+      "id": 27,
+      "name": "Horror"
+    },
+    {
+      "id": 35,
+      "name": "Comedy"
+    },
+    {
+      "id": 14,
+      "name": "Fantasy"
+    }
+  ],
+  "runtime": 96,
+  "voteAverage": 6.668,
+  "voteCount": 394,
+  "popularity": 16.4818,
+  "status": "Released",
+  "tagline": "It's Buddy!",
+  "budget": 3000000,
+  "revenue": 26977845,
+  "productionCompanies": [
+    {
+      "id": 18609,
+      "name": "BoulderLight Pictures",
+      "logoPath": "/pxtYCfl1DWzvizqZcYwE4NefOOF.png",
+      "originCountry": "US"
+    },
+    {
+      "id": 28286,
+      "name": "Low Spark Films",
+      "logoPath": "/m4zzuwJbTrqw5qZHoXpySkC87jE.png",
+      "originCountry": "US"
+    },
+    {
+      "id": 188458,
+      "name": "SIPUR",
+      "logoPath": "/limNPrYGEOyKb4kjcZKdIk6K0Sh.png",
+      "originCountry": "IL"
+    },
+    {
+      "id": 312527,
+      "name": "Substance",
+      "logoPath": null,
+      "originCountry": "US"
+    }
+  ],
+  "productionCountries": [
+    {
+      "iso31661": "US",
+      "name": "United States"
+    },
+    {
+      "iso31661": "IL",
+      "name": "Israel"
+    }
+  ],
+  "spokenLanguages": [
+    {
+      "englishName": "English",
+      "iso6391": "en",
+      "name": "English"
+    },
+    {
+      "englishName": "Spanish",
+      "iso6391": "es",
+      "name": "Español"
+    }
+  ],
+  "adult": false,
+  "video": false,
+  "originalLanguage": "en",
+  "imdbId": "tt37281055",
+  "homepage": "https://roadsideattractions.com/filmography/Buddy/"
+}

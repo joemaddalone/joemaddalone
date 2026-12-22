@@ -1,0 +1,63 @@
+{
+  "id": 1458099,
+  "title": "The Only Living Pickpocket in New York",
+  "originalTitle": "The Only Living Pickpocket in New York",
+  "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+  "releaseDate": "2026-10-16",
+  "posterPath": "/zNh3rksFBTAGC426LBTwQlhehdB.jpg",
+  "backdropPath": "/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    }
+  ],
+  "runtime": 89,
+  "voteAverage": 7.144,
+  "voteCount": 118,
+  "popularity": 55.8971,
+  "status": "Released",
+  "tagline": "",
+  "budget": 0,
+  "revenue": 5991293,
+  "productionCompanies": [
+    {
+      "id": 2531,
+      "name": "MRC",
+      "logoPath": "/9MfCJ2G6Nrf9yyRj4tAgPmMiDcn.png",
+      "originCountry": "US"
+    },
+    {
+      "id": 37871,
+      "name": "T-Street",
+      "logoPath": "/aUOo1S2AabqQnRrXK6XuObWPDyK.png",
+      "originCountry": "US"
+    }
+  ],
+  "productionCountries": [
+    {
+      "iso31661": "US",
+      "name": "United States"
+    }
+  ],
+  "spokenLanguages": [
+    {
+      "englishName": "English",
+      "iso6391": "en",
+      "name": "English"
+    }
+  ],
+  "adult": false,
+  "video": false,
+  "originalLanguage": "en",
+  "imdbId": "tt36482679",
+  "homepage": "https://www.sonyclassics.com/film/theonlylivingpickpocketinnewyork/"
+}

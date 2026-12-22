@@ -1,0 +1,73 @@
+{
+  "id": 1437396,
+  "title": "Your Mother Your Mother Your Mother",
+  "originalTitle": "Your Mother Your Mother Your Mother",
+  "overview": "Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him – and the beliefs threatening to unravel within.",
+  "releaseDate": "2026-09-25",
+  "posterPath": "/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
+  "backdropPath": "/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
+  "genres": [
+    {
+      "id": 80,
+      "name": "Crime"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "runtime": 112,
+  "voteAverage": 6.6,
+  "voteCount": 150,
+  "popularity": 20.8782,
+  "status": "Released",
+  "tagline": "To be a parent is to be at war.",
+  "budget": 4000000,
+  "revenue": 3867688,
+  "productionCompanies": [
+    {
+      "id": 114128,
+      "name": "Two & Two Pictures",
+      "logoPath": "/cJ39EvHmQ7fDEUkiTMZUikhG2eM.png",
+      "originCountry": "GB"
+    },
+    {
+      "id": 267168,
+      "name": "Orion Pictures",
+      "logoPath": "/xAot4SSOIHiWQ2WEnVXYGR1lce9.png",
+      "originCountry": "US"
+    }
+  ],
+  "productionCountries": [
+    {
+      "iso31661": "US",
+      "name": "United States"
+    },
+    {
+      "iso31661": "GB",
+      "name": "United Kingdom"
+    }
+  ],
+  "spokenLanguages": [
+    {
+      "englishName": "English",
+      "iso6391": "en",
+      "name": "English"
+    },
+    {
+      "englishName": "Arabic",
+      "iso6391": "ar",
+      "name": "العربية"
+    },
+    {
+      "englishName": "Spanish",
+      "iso6391": "es",
+      "name": "Español"
+    }
+  ],
+  "adult": false,
+  "video": false,
+  "originalLanguage": "en",
+  "imdbId": "tt35856037",
+  "homepage": "https://www.amazon.com/salp/yourmother?hhf"
+}
